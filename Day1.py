@@ -1,0 +1,1 @@
+loc=50;print(len(list(filter(lambda x: x == 0, [loc:=((loc + turn[1])%100 if turn[0] == "R" else (loc - turn[1])%100) for turn in [(line[0], int(line[1:])) for line in open("day1_input.txt", "r").readlines()]]))))
